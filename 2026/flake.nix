@@ -11,7 +11,10 @@
     in
     {
       devShells.${system}.default = pkgs.mkShell {
-        packages = with pkgs; [ go ];
+        packages = with pkgs; [
+          go
+          delve
+        ];
       };
     };
 }
