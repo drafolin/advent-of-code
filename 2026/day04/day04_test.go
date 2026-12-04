@@ -1,0 +1,48 @@
+package day04
+
+import (
+	"strings"
+	"testing"
+)
+
+func TestPart1(t *testing.T) {
+	const testString = `rgbrgbrgbr
+?rv
+o??v???y
+??bg?v??
+??b?????
+???`
+
+	const expected = 16
+	lines := strings.Split(testString, "\n")
+	res := firstPart(lines)
+
+	if res != expected {
+		t.Errorf("First part is %d, expected %d", res, expected)
+	}
+}
+
+func TestPart2(t *testing.T) {
+	const testString = `rro??
+?g
+?g???
+??r?????
+??g?
+??
+yy?v?o
+???v
+b?g??
+?y??v?or
+????r?o
+??
+?????
+?r??v?r`
+
+	const expected = 16
+	lines := strings.Split(testString, "\n")
+	res := secondPart(lines)
+
+	if res != expected {
+		t.Errorf("Second part is %d, expected %d", res, expected)
+	}
+}
