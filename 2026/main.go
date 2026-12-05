@@ -7,6 +7,7 @@ import (
 	"github.com/drafolin/advent-of-code/2026/day02"
 	"github.com/drafolin/advent-of-code/2026/day03"
 	"github.com/drafolin/advent-of-code/2026/day04"
+	"github.com/drafolin/advent-of-code/2026/day05"
 )
 
 func main() {
@@ -21,6 +22,8 @@ func main() {
 		day03.Main()
 	case "day04":
 		day04.Main()
+	case "day05":
+		day05.Main()
 	default:
 		panic("unknown day")
 	}
